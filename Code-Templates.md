@@ -2,6 +2,8 @@
 
 The data type adds a **FHIR Functions** category to the reference list of the script editors (since 1.2.0). It holds 16 ready-made snippets: validating and converting with `FhirTools`, reading the result of the inbound validation, and E4X patterns for FHIR XML. In the Swing Administrator they come with the plugin; there is nothing to import.
 
+<img width="918" height="615" alt="The FHIR Functions library with its 16 templates" src="https://github.com/user-attachments/assets/eb2b330c-db00-42c3-b128-cf673f2a987e" />
+
 ## Using them
 
 1. Open a script: a JavaScript filter rule or transformer step, a response transformer, or a deploy, undeploy, preprocessor or postprocessor script.
