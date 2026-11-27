@@ -2,7 +2,9 @@
 
 Set the data type of a connector to **FHIR** and click *Properties* next to it.
 
-![The Set Data Types dialog in the Web Administrator, with FHIR as inbound and outbound data type and the FHIR properties of the source connector](images/fhir-set-data-types.png)
+[![The inbound FHIR properties of the source connector in the Set Data Types dialog of the Web Administrator](images/fhir-set-data-types-inbound.png)](images/fhir-set-data-types.png)
+
+The inbound properties of the source connector in the Web Administrator. Click the image for the whole *Set Data Types* dialog.
 
 | Property | Default | What it does |
 | --- | --- | --- |
