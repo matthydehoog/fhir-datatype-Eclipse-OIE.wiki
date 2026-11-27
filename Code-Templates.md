@@ -67,6 +67,14 @@ The web administrator's reference list has no way yet for plugins to add a categ
 2. Select [`examples/fhir-functions-code-templates.xml`](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/blob/main/examples/fhir-functions-code-templates.xml) from the repository.
 3. In a script editor's **Reference** panel, choose the category **FHIR Functions**.
 
+The imported library on the Code Templates page:
+
+![The Code Templates page of the Web Administrator with the library FHIR Functions and the template Validate FHIR resource opened](images/fhir-code-templates.png)
+
+And its templates in the Reference panel of a transformer step:
+
+![The Reference tab of a transformer step in the Web Administrator, with Category FHIR Functions and its templates](images/fhir-webadmin-reference.png)
+
 The library includes all channels, because the web administrator only lists libraries that apply to the channel; its drag-and-drop templates still add nothing to the scripts. You don't need it in the Swing Administrator, where it would show the templates a second time.
 
 More detail: the [code templates guide](https://github.com/matthydehoog/fhir-datatype-Eclipse-OIE/blob/main/docs/code-templates.md).

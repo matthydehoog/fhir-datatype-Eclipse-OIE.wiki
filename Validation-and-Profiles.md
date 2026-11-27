@@ -2,6 +2,10 @@
 
 The data type validates with [HAPI FHIR](https://hapifhir.io) against the chosen *FHIR Version* (R4, R4B or R5): structure, data types, cardinality, required elements, value set bindings and invariants. What happens to an invalid message is set with *Invalid Messages* (Reject or Accept) and *Invalid When* (Errors or Warnings); see [[Properties]].
 
+A rejected message in the message browser: status ERROR, and the Errors tab lists every issue.
+
+![A rejected FHIR message in the message browser of the Web Administrator, with status ERROR and the validation issues in the Errors tab](images/fhir-message-rejected.png)
+
 ## Profiles and packages
 
 Put the packages or files on the server and enter the folder in *Profile Packages*, for example `C:\fhir\profiles` or `/opt/oie/fhir/profiles`. A folder is read with its subfolders. Several files or folders are separated by `;`. Accepted:
@@ -18,6 +22,8 @@ Package nictiz.fhir.nl.r4.zib2020#0.12.1-beta.1 is for FHIR 4.0.1, but FHIR Vers
 **Which profile.** A resource is validated against the profiles in its `meta.profile`. Set *Required Profile* to validate every message against one profile as well, for example `http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient`. An unknown profile is an error.
 
 **Changing the files.** Profiles are loaded once per combination of settings and kept in memory. Restart the channel after changing the files.
+
+![Profile Packages, Required Profile, Unknown Code Systems, Allow Unknown Extensions and Terminology Server in the Set Data Types dialog](images/fhir-properties-profiles.png)
 
 ## Codes and terminology
 

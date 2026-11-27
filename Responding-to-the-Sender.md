@@ -20,6 +20,10 @@ The HTTP status and content type are put in the channel map and the source map. 
 
 Without these, the listener answers `500` for a rejected message instead of `400`, still with the OperationOutcome as the body.
 
+The message browser shows the response that went back, in the Response tab of the message:
+
+![The Response tab of a message that an HTTP Listener rejected: status ERROR and the OperationOutcome sent back to the client](images/fhir-message-operationoutcome.png)
+
 ## Your own response
 
 To build your own response, use `$('fhirOperationOutcome')`, which is filled whenever inbound validation runs (see [Properties](Properties#connector-map)).

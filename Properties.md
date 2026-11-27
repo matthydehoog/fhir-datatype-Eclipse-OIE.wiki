@@ -2,6 +2,8 @@
 
 Set the data type of a connector to **FHIR** and click *Properties* next to it.
 
+![The Set Data Types dialog in the Web Administrator, with FHIR as inbound and outbound data type and the FHIR properties of the source connector](images/fhir-set-data-types.png)
+
 | Property | Default | What it does |
 | --- | --- | --- |
 | FHIR Version | R4 | The FHIR version of the messages: R4, R4B or R5. Used for validation and for converting between JSON and XML; profile packages must be for the same version |
@@ -20,6 +22,10 @@ Set the data type of a connector to **FHIR** and click *Properties* next to it.
 | Allow Unknown Extensions | on | Accept extensions whose definition is unknown |
 | Terminology Server | empty | Optional FHIR terminology server for codes the validator cannot check offline |
 | Split Batch By (Batch) | Bundle Entry | *Bundle Entry*: every `Bundle.entry.resource` is one message. *JavaScript*: your own splitter. Only used with *Process Batch* on (see [Batch processing](Batch-Processing)) |
+
+Further down in the same dialog, the format and validation properties:
+
+![Transformer Format, Output Format, Pretty Print, Validate Inbound, Validate Outbound and Invalid Messages in the Set Data Types dialog](images/fhir-properties-validation.png)
 
 ## Every connector validates with its own properties
 
@@ -43,6 +49,10 @@ Inbound validation sets these variables, also when invalid messages are accepted
 | `fhirOperationOutcome` | The issues as a FHIR `OperationOutcome` resource (JSON), ready to return to the sender |
 | `mirth_type` | Resource type, for example `Patient` or `Bundle` |
 | `mirth_version` | The *FHIR Version*: `R4`, `R4B` or `R5` |
+
+The variables in the message browser's Mappings tab, for a rejected Patient with four issues:
+
+![The Mappings tab of a rejected message, with fhirIssueCount, fhirIssues and fhirOperationOutcome in the connector map](images/fhir-message-variables.png)
 
 For example, a source filter that only lets valid messages through, with *Invalid Messages* on *Accept*:
 

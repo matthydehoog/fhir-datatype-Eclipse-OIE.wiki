@@ -14,6 +14,10 @@ msg.appendChild(<birthDate value="1980-01-01"/>);
 
 You don't have to mind the FHIR element order: after the transformer the FHIR engine writes the message again, JSON or XML, in the order of the specification. So `birthDate` ends up after `gender`, wherever you appended it. An element that is not in the specification is refused with an error instead of being dropped.
 
+The Message Trees tab shows the same: here a JSON Patient as inbound template, as FHIR XML with every value in `@value`:
+
+![The Message Trees tab of a source transformer with a JSON Patient as inbound template, shown as FHIR XML with @value attributes](images/fhir-message-tree.png)
+
 With *Strip Namespaces* off, E4X needs the FHIR namespace in every path.
 
 ## JSON in the transformer
