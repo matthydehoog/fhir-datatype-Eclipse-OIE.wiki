@@ -2,7 +2,7 @@
 
 An HL7 FHIR data type for [Eclipse Open Integration Engine](https://github.com/OpenIntegrationEngine) (OIE, a fork of Mirth Connect). Choose **FHIR** as a connector's data type and OIE reads, validates, transforms and writes FHIR messages.
 
-<img width="1641" height="722" alt="Set Data Types: FHIR as the data type of the source and destinations" src="https://github.com/user-attachments/assets/4543f108-2e8b-4dec-bb63-bb3052fd17c7" />
+<img width="1641" alt="Set Data Types: FHIR as the data type of the source and destinations" src="https://github.com/user-attachments/assets/4543f108-2e8b-4dec-bb63-bb3052fd17c7" />
 
 ## What it does
 
