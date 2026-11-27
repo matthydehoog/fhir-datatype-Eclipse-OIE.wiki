@@ -22,7 +22,7 @@ Without these, the listener answers `500` for a rejected message instead of `400
 
 The message browser shows the response that went back, in the Response tab of the message:
 
-![The Response tab of a message that an HTTP Listener rejected: status ERROR and the OperationOutcome sent back to the client](images/fhir-message-operationoutcome.png)
+[![The Response tab of a message that an HTTP Listener rejected: status ERROR and the OperationOutcome sent back to the client](images/fhir-message-operationoutcome-crop.png)](images/fhir-message-operationoutcome.png)
 
 ## Your own response
 

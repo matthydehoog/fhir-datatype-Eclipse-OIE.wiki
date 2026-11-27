@@ -4,7 +4,7 @@ The data type validates with [HAPI FHIR](https://hapifhir.io) against the chosen
 
 A rejected message in the message browser: status ERROR, and the Errors tab lists every issue.
 
-![A rejected FHIR message in the message browser of the Web Administrator, with status ERROR and the validation issues in the Errors tab](images/fhir-message-rejected.png)
+[![A rejected FHIR message in the message browser of the Web Administrator, with status ERROR and the validation issues in the Errors tab](images/fhir-message-rejected-crop.png)](images/fhir-message-rejected.png)
 
 ## Profiles and packages
 
@@ -23,7 +23,7 @@ Package nictiz.fhir.nl.r4.zib2020#0.12.1-beta.1 is for FHIR 4.0.1, but FHIR Vers
 
 **Changing the files.** Profiles are loaded once per combination of settings and kept in memory. Restart the channel after changing the files.
 
-![Profile Packages, Required Profile, Unknown Code Systems, Allow Unknown Extensions and Terminology Server in the Set Data Types dialog](images/fhir-properties-profiles.png)
+[![Profile Packages, Required Profile, Unknown Code Systems, Allow Unknown Extensions and Terminology Server in the Set Data Types dialog](images/fhir-properties-profiles-crop.png)](images/fhir-properties-profiles.png)
 
 ## Codes and terminology
 

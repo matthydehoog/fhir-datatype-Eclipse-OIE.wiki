@@ -16,7 +16,7 @@ You don't have to mind the FHIR element order: after the transformer the FHIR en
 
 The Message Trees tab shows the same: here a JSON Patient as inbound template, as FHIR XML with every value in `@value`:
 
-![The Message Trees tab of a source transformer with a JSON Patient as inbound template, shown as FHIR XML with @value attributes](images/fhir-message-tree.png)
+[![The Message Trees tab of a source transformer with a JSON Patient as inbound template, shown as FHIR XML with @value attributes](images/fhir-message-tree-crop.png)](images/fhir-message-tree.png)
 
 With *Strip Namespaces* off, E4X needs the FHIR namespace in every path.
 

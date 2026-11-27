@@ -27,7 +27,7 @@ The inbound properties of the source connector in the Web Administrator. Click t
 
 Further down in the same dialog, the format and validation properties:
 
-![Transformer Format, Output Format, Pretty Print, Validate Inbound, Validate Outbound and Invalid Messages in the Set Data Types dialog](images/fhir-properties-validation.png)
+[![Transformer Format, Output Format, Pretty Print, Validate Inbound, Validate Outbound and Invalid Messages in the Set Data Types dialog](images/fhir-properties-validation-crop.png)](images/fhir-properties-validation.png)
 
 ## Every connector validates with its own properties
 
@@ -54,7 +54,7 @@ Inbound validation sets these variables, also when invalid messages are accepted
 
 The variables in the message browser's Mappings tab, for a rejected Patient with four issues:
 
-![The Mappings tab of a rejected message, with fhirIssueCount, fhirIssues and fhirOperationOutcome in the connector map](images/fhir-message-variables.png)
+[![The Mappings tab of a rejected message, with fhirIssueCount, fhirIssues and fhirOperationOutcome in the connector map](images/fhir-message-variables-crop.png)](images/fhir-message-variables.png)
 
 For example, a source filter that only lets valid messages through, with *Invalid Messages* on *Accept*:
 

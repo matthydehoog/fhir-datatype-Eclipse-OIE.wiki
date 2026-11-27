@@ -69,11 +69,11 @@ The web administrator's reference list has no way yet for plugins to add a categ
 
 The imported library on the Code Templates page:
 
-![The Code Templates page of the Web Administrator with the library FHIR Functions and the template Validate FHIR resource opened](images/fhir-code-templates.png)
+[![The Code Templates page of the Web Administrator with the library FHIR Functions and the template Validate FHIR resource opened](images/fhir-code-templates-crop.png)](images/fhir-code-templates.png)
 
 And its templates in the Reference panel of a transformer step:
 
-![The Reference tab of a transformer step in the Web Administrator, with Category FHIR Functions and its templates](images/fhir-webadmin-reference.png)
+[![The Reference tab of a transformer step in the Web Administrator, with Category FHIR Functions and its templates](images/fhir-webadmin-reference-crop.png)](images/fhir-webadmin-reference.png)
 
 The library includes all channels, because the web administrator only lists libraries that apply to the channel; its drag-and-drop templates still add nothing to the scripts. You don't need it in the Swing Administrator, where it would show the templates a second time.
 
