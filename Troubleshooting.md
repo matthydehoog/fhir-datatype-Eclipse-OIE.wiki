@@ -7,7 +7,7 @@
 | The first message after a deploy is slow | The specification is loaded | Normal: a few seconds once, then tens of milliseconds per message |
 | A destination fails with *Profile reference … has not been checked because it could not be found* | Every connector validates with its own properties; the destination has no *Profile Packages* | Turn off *Validate Inbound* on the destinations, or give them the same *Profile Packages*. See [[Properties]] |
 | *Package … is for FHIR 4.0.1, but FHIR Version is R5 (5.0.0)* | The profile packages are for another FHIR version | Set *FHIR Version* to match the packages, or use packages for that version |
-| Changed profile files are not used | Profiles are kept in memory | Restart the channel |
+| Changed profile files are not used | Profiles are kept in memory | Redeploy the channel, or wait a minute (1.8.0 and later); before 1.8.0, restart the OIE service. See [Validation and Profiles](Validation-and-Profiles) |
 | *Resource type … is not in Resource Types* | The message, or an entry of a Bundle, has a type not in *Resource Types* | Add the type (and `Bundle` for Bundles), or empty the property |
 | *FHIR XML must not contain a DOCTYPE (DTD) declaration* | The XML has a `<!DOCTYPE …>` | By design: FHIR does not allow DTDs. See [[Security]] |
 | An element is refused after the transformer | The element is not in the FHIR specification (often a typo) | Fix the name; elements are refused instead of silently dropped |
