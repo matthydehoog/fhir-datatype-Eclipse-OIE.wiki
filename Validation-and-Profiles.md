@@ -21,7 +21,7 @@ Package nictiz.fhir.nl.r4.zib2020#0.12.1-beta.1 is for FHIR 4.0.1, but FHIR Vers
 
 **Which profile.** A resource is validated against the profiles in its `meta.profile`. Set *Required Profile* to validate every message against one profile as well, for example `http://nictiz.nl/fhir/StructureDefinition/nl-core-Patient`. An unknown profile is an error.
 
-**Changing the files.** Profiles are loaded once per combination of settings and kept in memory. Restart the channel after changing the files.
+**Changing the files.** Profiles are loaded once per combination of settings and kept in memory. From 1.8.0, redeploy the channel after adding, replacing or removing a package or file: the validator is built again with the new files, without restarting the service. Channels that keep running pick up the change within a minute. A change is noticed by the files' size and modification time, and by files added to or removed from the folder. Before 1.8.0, restart the OIE service.
 
 [![Profile Packages, Required Profile, Unknown Code Systems, Allow Unknown Extensions and Terminology Server in the Set Data Types dialog](images/fhir-properties-profiles-crop.png)](images/fhir-properties-profiles.png)
 
